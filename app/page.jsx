@@ -36,6 +36,26 @@ const SKILLS = [
 
 const PROJECTS = [
   {
+    title: 'Cestra Dashboards',
+    description:
+      'At Cestra, a stablecoin payments startup, I designed and built the user dashboard and an 8-screen admin operations console as the sole frontend developer, shipping the admin side in 10 days. It has role-based access, masked sensitive data, audit logs, KYC review, and server-side paginated tables, and is used by ops, compliance, support, and the CTO.',
+    tags: ['React', 'TypeScript', 'TanStack', 'Vite', 'React Query', 'Zustand'],
+  },
+  {
+    title: 'Cort',
+    description:
+      'A spending-limited AI agent wallet on Stellar that limits fund loss when a company is compromised. A Soroban smart contract enforces a payee allowlist and per-payment cap on-chain, so a hijacked AI agent cannot pay unapproved addresses or go over the limit.',
+    tags: ['Rust', 'Soroban', 'Stellar', 'TypeScript', 'React', 'Groq'],
+    github: 'https://github.com/I-code-like-a-pro/cort',
+  },
+  {
+    title: 'SkillBridge',
+    description:
+      'A platform that helps students gain verifiable work experience: AI-generated job simulations, AI-designed courses with quizzes, and signed certificates employers can verify offline. Zero-dependency, offline-first Node.js app with 90 automated tests.',
+    tags: ['Node.js', 'JavaScript', 'Gemini', 'Claude', 'Ed25519'],
+    github: 'https://github.com/I-code-like-a-pro/Automated-System',
+  },
+  {
     title: 'ArtistSphere',
     description:
       'A modern music portfolio platform for artists to showcase their discography, share albums, and connect with fans.',
@@ -48,7 +68,7 @@ const PROJECTS = [
     description:
       'An intelligent conversational AI assistant capable of natural language processing, interactive games, and providing helpful information to users.',
     tags: ['JavaScript', 'React', 'CSS'],
-    github: 'https://github.com/I-code-like-a-pro/chatbot',
+    github: 'https://github.com/I-code-like-a-pro/my-chatbot-',
     live: 'https://my-chatbot-wtg7.vercel.app/',
   },
   {
@@ -256,8 +276,8 @@ export default function Home() {
                 View Projects
               </a>
               <a
-                href="/Emaediong--CV.docx"
-                download="Emaediong_Chrysanthus_Resume.docx"
+                href="/Emaediong_Solomon_Resume.pdf"
+                download="Emaediong_Solomon_Resume.pdf"
                 className="border-2 border-gray-300 text-gray-600 px-8 py-3 rounded-lg font-medium hover:border-primary hover:text-primary transition-colors duration-300 flex items-center justify-center gap-2"
               >
                 <FiDownload /> Resume
@@ -332,10 +352,10 @@ export default function Home() {
               className="space-y-4"
             >
               <p className="text-lg text-gray-600">
-                I&apos;m a passionate web developer with over 3 years of experience creating
-                stunning digital experiences. My journey in web development started with
-                a curiosity for how things work on the internet, and it has evolved into
-                a full-fledged career doing what I love.
+                I&apos;m a full-stack web developer who has been building web apps since 2024.
+                I work as a Software Developer at Cestra, a stablecoin payments startup, where
+                I designed and built the user dashboard and an 8-screen admin console, and I
+                freelance for small businesses, building websites and payment systems.
               </p>
               <p className="text-lg text-gray-600">
                 I specialize in building responsive web applications using modern
@@ -344,9 +364,8 @@ export default function Home() {
                 provide exceptional user experiences.
               </p>
               <p className="text-lg text-gray-600">
-                When I&apos;m not coding, you can find me exploring new technologies,
-                contributing to open-source projects, or sharing my knowledge with the
-                developer community through blog posts and mentoring.
+                When I&apos;m not coding for clients, I teach Python online, build AI and
+                blockchain side projects, and take part in hackathons.
               </p>
             </motion.div>
 
@@ -359,9 +378,9 @@ export default function Home() {
             >
               <div className="grid grid-cols-1 gap-6">
                 {[
-                  { value: '3+',  label: 'Years Experience' },
-                  { value: '20+', label: 'Happy Clients' },
-                  { value: '5+',  label: 'Technologies' },
+                  { value: '4+',  label: 'Client Projects Delivered' },
+                  { value: '8',   label: 'Admin Screens Shipped in 10 Days' },
+                  { value: '15+', label: 'Technologies' },
                 ].map(({ value, label }) => (
                   <div key={label} className="text-center">
                     <div className="text-4xl font-bold text-primary mb-2">{value}</div>
@@ -477,23 +496,28 @@ export default function Home() {
                     ))}
                   </div>
 
+                  {/* Links are optional: work projects have no public code or demo */}
                   <div className="flex justify-between items-center">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-gray-600 hover:text-primary transition-colors duration-300"
-                    >
-                      <FiGithub /> Code
-                    </a>
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-gray-600 hover:text-primary transition-colors duration-300"
-                    >
-                      <FiExternalLink /> Live Demo
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 text-gray-600 hover:text-primary transition-colors duration-300"
+                      >
+                        <FiGithub /> Code
+                      </a>
+                    )}
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 text-gray-600 hover:text-primary transition-colors duration-300"
+                      >
+                        <FiExternalLink /> Live Demo
+                      </a>
+                    )}
                   </div>
                 </div>
               </motion.div>
@@ -606,7 +630,7 @@ export default function Home() {
               <a href="https://github.com/I-code-like-a-pro/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiGithub size={20} />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
+              <a href="https://www.linkedin.com/in/emaediong-chrysanthus-21828b377" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiLinkedin size={20} />
               </a>
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">

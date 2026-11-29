@@ -56,6 +56,13 @@ const PROJECTS = [
     github: 'https://github.com/I-code-like-a-pro/Automated-System',
   },
   {
+    title:'SME-AI',
+    description:"A voice-first business companion for micro-traders, in English, Nigerian Pidgin, Swahili, and Hindi. Traders log a sale by speaking or typing it in plain language, see weekly and monthly revenue charts, and get financial tips. The hackathon version used Groq, Tavily, and Supabase; this public build runs fully in the browser.",
+    tags:["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Recharts", "Web Speech API"],
+    github:'https://github.com/I-code-like-a-pro/SME-AI',
+    live:"https://sme-ai-psi.vercel.app/"
+  },
+  {
     title: 'ArtistSphere',
     description:
       'A modern music portfolio platform for artists to showcase their discography, share albums, and connect with fans.',
@@ -78,14 +85,8 @@ const PROJECTS = [
     tags: ['Python', 'HTML', 'CSS', 'Flask', 'SQLite'],
     github: 'https://github.com/I-code-like-a-pro/temp_repo_storage',
     live: 'https://temp-repo-storage-7avj.vercel.app/',
-  },
-  {
-    title:'SME-AI',
-    description:"SME AI is an AI-powered financial assistant designed for small traders and micro-business owners who operate outside the formal banking system. It monitors real-time market prices, tracks sales, and proactively alerts traders when they are selling at a loss — all through a simple conversational interface that requires no financial literacy to use",
-    tags:["Next.js", "Express", "Supabase"],
-    github:'https://github.com/I-code-like-a-pro/SME-AI',
-    live:"https://sme-ai-psi.vercel.app/"
   }
+
 ]
 
 // ─── Component ───────────────────────────────────────────────────────────────

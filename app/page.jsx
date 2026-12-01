@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import {
-  FiMenu, FiX, FiGithub, FiLinkedin, FiTwitter, FiMail,
+  FiMenu, FiX, FiGithub, FiTwitter, FiMail,
   FiArrowDown, FiArrowUp, FiMapPin, FiPhone, FiExternalLink, FiDownload,
 } from 'react-icons/fi'
 import {
@@ -38,7 +38,7 @@ const PROJECTS = [
   {
     title: 'Cestra Dashboards',
     description:
-      'At Cestra, a stablecoin payments startup, I designed and built the user dashboard and an 8-screen admin operations console as the sole frontend developer, shipping the admin side in 10 days. It has role-based access, masked sensitive data, audit logs, KYC review, and server-side paginated tables, and is used by ops, compliance, support, and the CTO.',
+      'At Cestra, a stablecoin payments startup, I designed and built the user dashboard and an 8-screen admin operations console as the sole frontend developer, delivering the admin side in 10 days. It has role-based access, masked sensitive data, audit logs, KYC review, and server-side paginated tables, and is built for ops, compliance, support, and the CTO ahead of the platform\'s launch.',
     tags: ['React', 'TypeScript', 'TanStack', 'Vite', 'React Query', 'Zustand'],
   },
   {
@@ -630,9 +630,6 @@ export default function Home() {
             <div className="flex space-x-6">
               <a href="https://github.com/I-code-like-a-pro/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiGithub size={20} />
-              </a>
-              <a href="https://www.linkedin.com/in/emaediong-chrysanthus-21828b377" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
-                <FiLinkedin size={20} />
               </a>
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiTwitter size={20} />

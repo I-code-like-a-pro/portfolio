@@ -353,10 +353,11 @@ export default function Home() {
               className="space-y-4"
             >
               <p className="text-lg text-gray-600">
-                I&apos;m a full-stack web developer who has been building web apps since 2024.
-                I work as a Software Developer at Cestra, a stablecoin payments startup, where
-                I designed and built the user dashboard and an 8-screen admin console, and I
-                freelance for small businesses, building websites and payment systems.
+                I&apos;m a full-stack web developer from Port Harcourt, Nigeria, and a
+                Computer Science student at the University of Uyo. My journey started with
+                a curiosity for how things work on the internet, and I have been building
+                web apps since 2024. I enjoy turning ideas into products people can
+                actually use, and solving problems along the way.
               </p>
               <p className="text-lg text-gray-600">
                 I specialize in building responsive web applications using modern
@@ -365,7 +366,7 @@ export default function Home() {
                 provide exceptional user experiences.
               </p>
               <p className="text-lg text-gray-600">
-                When I&apos;m not coding for clients, I teach Python online, build AI and
+                When I&apos;m not coding, I teach Python online, build AI and
                 blockchain side projects, and take part in hackathons.
               </p>
             </motion.div>
@@ -379,8 +380,8 @@ export default function Home() {
             >
               <div className="grid grid-cols-1 gap-6">
                 {[
-                  { value: '4+',  label: 'Client Projects Delivered' },
-                  { value: '8',   label: 'Admin Screens Shipped in 10 Days' },
+                  { value: '2+',  label: 'Years Building Web Apps' },
+                  { value: '7',   label: 'Projects Built' },
                   { value: '15+', label: 'Technologies' },
                 ].map(({ value, label }) => (
                   <div key={label} className="text-center">

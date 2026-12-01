@@ -356,7 +356,7 @@ export default function Home() {
                 I&apos;m a full-stack web developer from Port Harcourt, Nigeria, and a
                 Computer Science student at the University of Uyo. My journey started with
                 a curiosity for how things work on the internet, and I have been building
-                web apps since 2024. I enjoy turning ideas into products people can
+                web apps since 2023. I enjoy turning ideas into products people can
                 actually use, and solving problems along the way.
               </p>
               <p className="text-lg text-gray-600">
@@ -380,7 +380,8 @@ export default function Home() {
             >
               <div className="grid grid-cols-1 gap-6">
                 {[
-                  { value: '2+',  label: 'Years Building Web Apps' },
+                  { value: '3+',  label: 'Years Building Web Apps' },
+                  { value: '20+', label: 'Clients Served' },
                   { value: '7',   label: 'Projects Built' },
                   { value: '15+', label: 'Technologies' },
                 ].map(({ value, label }) => (

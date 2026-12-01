@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import {
-  FiMenu, FiX, FiGithub, FiTwitter, FiMail,
+  FiMenu, FiX, FiGithub, FiLinkedin, FiTwitter, FiMail,
   FiArrowDown, FiArrowUp, FiMapPin, FiPhone, FiExternalLink, FiDownload,
 } from 'react-icons/fi'
 import {
@@ -630,6 +630,9 @@ export default function Home() {
             <div className="flex space-x-6">
               <a href="https://github.com/I-code-like-a-pro/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiGithub size={20} />
+              </a>
+              <a href="https://www.linkedin.com/in/emaediong-chrysanthus-203791453/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
+                <FiLinkedin size={20} />
               </a>
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
                 <FiTwitter size={20} />
